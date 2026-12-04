@@ -1,3 +1,10 @@
+## [0.1.6](https://github.com/eduardo191-star/quackjs-java/compare/v0.1.5...v0.1.6) (2026-12-04)
+
+
+### Bug Fixes
+
+* round 3 - workflow credentials and build config ([77652b8](https://github.com/eduardo191-star/quackjs-java/commit/77652b858e8454835b599f6963396397c888f7df))
+
 ## [0.1.5](https://github.com/eduardo191-star/quackjs-java/compare/v0.1.4...v0.1.5) (2026-12-04)
 
 
