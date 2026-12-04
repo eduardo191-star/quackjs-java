@@ -99,6 +99,6 @@ publishing {
 // AGP puts the javadoc jar in intermediates; make signing an explicit dependency of publishing
 tasks.configureEach {
     if (name.startsWith("publish") && name.endsWith("ToMavenCentralRepository")) {
-        dependsOn(tasks.named("signReleasePublication"))
+        dependsOn(tasks.matching { it.name.startsWith("sign") && it.name.contains("Publication") })
     }
 }
