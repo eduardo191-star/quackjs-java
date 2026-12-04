@@ -1,3 +1,10 @@
+## [0.1.5](https://github.com/eduardo191-star/quackjs-java/compare/v0.1.4...v0.1.5) (2026-12-04)
+
+
+### Bug Fixes
+
+* declare signing dependency for Central publish task ([e0f55bc](https://github.com/eduardo191-star/quackjs-java/commit/e0f55bc00fc4778bcd6d5f35f2074a4777e7ba85))
+
 ## [0.1.4](https://github.com/MorpheApp/quackjs-java/compare/v0.1.3...v0.1.4) (2026-11-22)
 
 
