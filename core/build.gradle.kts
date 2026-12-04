@@ -21,6 +21,7 @@ android {
     group = "io.github.eduardo191-star"
 
 mavenPublishing {
+    coordinates("io.github.eduardo191-star", "quackjs-java", project.version.toString())
     publishToMavenCentral()
     signAllPublications()
 
